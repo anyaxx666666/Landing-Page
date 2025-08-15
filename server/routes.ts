@@ -1,8 +1,8 @@
+import { insertContactSchema, insertUserSchema, loginSchema } from "@shared/schema";
 import type { Express } from "express";
 import { createServer, type Server } from "http";
-import { storage } from "./storage";
-import { insertUserSchema, loginSchema, insertContactSchema } from "@shared/schema";
 import { z } from "zod";
+import { storage } from "./storage";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // User registration
@@ -95,6 +95,19 @@ export async function registerRoutes(app: Express): Promise<Server> {
         });
       }
       res.status(500).json({ message: "Internal server error" });
+    }
+  });
+
+  // Development route to view all database data
+  app.get("/api/debug/data", async (req, res) => {
+    try {
+      await storage.getAllData();
+      res.json({ 
+        message: "Database data logged to console. Check your terminal for details.",
+        note: "This is in-memory storage, data will be lost when server restarts."
+      });
+    } catch (error) {
+      res.status(500).json({ message: "Error viewing database data" });
     }
   });
 

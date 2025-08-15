@@ -1,4 +1,4 @@
-import { type User, type InsertUser, type Contact, type InsertContact } from "@shared/schema";
+import { type Contact, type InsertContact, type InsertUser, type User } from "@shared/schema";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
@@ -32,9 +32,11 @@ export class MemStorage implements IStorage {
     const user: User = { 
       ...insertUser, 
       id,
+      targetScore: insertUser.targetScore || null,
       createdAt: new Date()
     };
     this.users.set(id, user);
+    console.log('📊 Database: User created:', { id: user.id, email: user.email, firstName: user.firstName });
     return user;
   }
 
@@ -43,10 +45,18 @@ export class MemStorage implements IStorage {
     const contact: Contact = {
       ...insertContact,
       id,
+      targetScore: insertContact.targetScore || null,
       createdAt: new Date()
     };
     this.contacts.set(id, contact);
+    console.log('📊 Database: Contact created:', { id: contact.id, name: contact.name, email: contact.email, message: contact.message.substring(0, 50) + '...' });
     return contact;
+  }
+
+  // Add method to view all data
+  async getAllData() {
+    console.log('📊 Database: All Users:', Array.from(this.users.values()));
+    console.log('📊 Database: All Contacts:', Array.from(this.contacts.values()));
   }
 }
 
