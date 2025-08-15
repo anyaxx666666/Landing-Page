@@ -67,7 +67,7 @@ export function HeroSection() {
         <div className="animate-float">
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold mb-6 cosmic-glow text-white dark:text-white">
             Master the{" "}
-            <span className="bg-gradient-to-r from-cosmic-700 to-nebula-700 bg-clip-text text-transparent dark:from-cosmic-400 dark:to-nebula-400">
+            <span className="text-purple-700 dark:text-purple-400 font-bold">
               GMAT
             </span>{" "}
             Universe
