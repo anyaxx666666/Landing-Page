@@ -71,7 +71,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
             variant="ghost"
             size="icon"
             onClick={onClose}
-            className="absolute top-4 right-4 text-gray-400 hover:text-black dark:hover:text-white"
+            className="absolute top-4 right-4 text-gray-400 hover:text-white"
             data-testid="button-close-auth"
           >
             <X className="h-6 w-6" />
@@ -95,7 +95,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                         <Input
                           type="email"
                           placeholder="Enter your email"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
                           data-testid="input-login-email"
                           {...field}
                         />
@@ -115,7 +115,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                         <Input
                           type="password"
                           placeholder="Enter your password"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
                           data-testid="input-login-password"
                           {...field}
                         />
@@ -165,7 +165,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                         <FormControl>
                           <Input
                             placeholder="First name"
-                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
+                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
                             data-testid="input-register-first-name"
                             {...field}
                           />
@@ -184,7 +184,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                         <FormControl>
                           <Input
                             placeholder="Last name"
-                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
+                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
                             data-testid="input-register-last-name"
                             {...field}
                           />
@@ -205,7 +205,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                         <Input
                           type="email"
                           placeholder="Enter your email"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
                           data-testid="input-register-email"
                           {...field}
                         />
@@ -225,7 +225,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                         <Input
                           type="password"
                           placeholder="Create a password"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
                           data-testid="input-register-password"
                           {...field}
                         />
