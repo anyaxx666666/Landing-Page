@@ -5,7 +5,7 @@ import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useAuth } from "@/hooks/use-auth";
 import { insertUserSchema, loginSchema, type InsertUser, type LoginUser } from "@shared/schema";
@@ -78,9 +78,11 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
 
         {mode === "login" ? (
           <div className="space-y-6">
-            <h2 className="text-2xl font-display font-bold text-center text-white">
-              Welcome Back, Space Explorer
-            </h2>
+            <DialogHeader>
+              <DialogTitle className="text-2xl font-display font-bold text-center text-white">
+                Welcome Back, Space Explorer
+              </DialogTitle>
+            </DialogHeader>
             <Form {...loginForm}>
               <form onSubmit={loginForm.handleSubmit(onLoginSubmit)} className="space-y-4">
                 <FormField
@@ -148,9 +150,11 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
           </div>
         ) : (
           <div className="space-y-6">
-            <h2 className="text-2xl font-display font-bold text-center text-white">
-              Begin Your Cosmic Journey
-            </h2>
+            <DialogHeader>
+              <DialogTitle className="text-2xl font-display font-bold text-center text-white">
+                Begin Your Cosmic Journey
+              </DialogTitle>
+            </DialogHeader>
             <Form {...registerForm}>
               <form onSubmit={registerForm.handleSubmit(onRegisterSubmit)} className="space-y-4">
                 <div className="grid grid-cols-2 gap-4">
