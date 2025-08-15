@@ -95,17 +95,6 @@ export function HeroSection() {
           </Button>
         </div>
 
-        {/* Scroll Indicator */}
-        <div 
-          className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce cursor-pointer"
-          onClick={() => scrollToSection("about")}
-          data-testid="scroll-indicator"
-        >
-          <div className="w-6 h-10 border-2 border-white rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-white rounded-full mt-2 animate-pulse" />
-          </div>
-          <p className="text-sm mt-2 text-gray-300">Scroll to explore</p>
-        </div>
       </div>
     </section>
   );
