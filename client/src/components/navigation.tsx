@@ -39,7 +39,7 @@ export function Navigation({ onAuthToggle }: NavigationProps) {
       className={`px-3 py-2 rounded-lg text-sm font-medium transition-all cosmic-glow-hover ${
         activeSection === id 
           ? "bg-cosmic-600 text-white" 
-          : "text-white dark:text-white hover:text-cosmic-300"
+          : "text-black dark:text-white hover:text-cosmic-300"
       }`}
       data-testid={`nav-link-${id}`}
     >
@@ -54,7 +54,7 @@ export function Navigation({ onAuthToggle }: NavigationProps) {
           {/* Logo */}
           <div className="flex items-center space-x-2">
             <div className="w-8 h-8 bg-gradient-to-br from-cosmic-500 to-nebula-500 rounded-lg" />
-            <span className="text-xl font-display font-bold text-white dark:text-white">
+            <span className="text-xl font-display font-bold text-black dark:text-white">
               GMAT Recipe
             </span>
           </div>
@@ -86,7 +86,7 @@ export function Navigation({ onAuthToggle }: NavigationProps) {
               variant="ghost"
               size="icon"
               onClick={toggleTheme}
-              className="cosmic-glow-hover text-white dark:text-white"
+              className="cosmic-glow-hover text-black dark:text-white"
               data-testid="button-theme-toggle"
             >
               {theme === "dark" ? (
@@ -102,7 +102,7 @@ export function Navigation({ onAuthToggle }: NavigationProps) {
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="md:hidden text-white dark:text-white"
+                  className="md:hidden text-black dark:text-white"
                   data-testid="button-mobile-menu"
                 >
                   <Menu className="h-6 w-6" />
@@ -117,7 +117,7 @@ export function Navigation({ onAuthToggle }: NavigationProps) {
                       className={`text-left px-3 py-2 rounded-lg text-sm font-medium transition-all ${
                         activeSection === item.id 
                           ? "bg-cosmic-600 text-white" 
-                          : "text-white dark:text-white hover:text-cosmic-300"
+                          : "text-black dark:text-white hover:text-cosmic-300"
                       }`}
                       data-testid={`mobile-nav-link-${item.id}`}
                     >

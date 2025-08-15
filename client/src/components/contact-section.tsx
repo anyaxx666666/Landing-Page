@@ -79,10 +79,10 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
     <section id="contact" className="relative section-min-height py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-5xl font-display font-bold mb-6 cosmic-glow text-white dark:text-white">
+          <h2 className="text-3xl sm:text-5xl font-display font-bold mb-6 cosmic-glow text-black dark:text-white">
             Launch Your Journey
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          <p className="text-xl text-black dark:text-gray-300 max-w-3xl mx-auto">
             Ready to begin your GMAT preparation? Get in touch with our cosmic learning experts
           </p>
         </div>
@@ -97,11 +97,11 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
                   name="name"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Full Name</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Full Name</FormLabel>
                       <FormControl>
                         <Input
                           placeholder="Enter your full name"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="input-name"
                           {...field}
                         />
@@ -116,12 +116,12 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Email Address</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Email Address</FormLabel>
                       <FormControl>
                         <Input
                           type="email"
                           placeholder="Enter your email"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="input-email"
                           {...field}
                         />
@@ -136,7 +136,7 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
                   name="targetScore"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Target GMAT Score</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Target GMAT Score</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
                           <SelectTrigger 
@@ -163,12 +163,12 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Message</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Message</FormLabel>
                       <FormControl>
                         <Textarea
                           rows={4}
                           placeholder="Tell us about your GMAT goals..."
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="textarea-message"
                           {...field}
                         />
@@ -193,7 +193,7 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
           {/* Contact Information */}
           <div className="space-y-8">
             <div className="glassmorphism dark:glassmorphism-dark p-8 rounded-2xl cosmic-glow-hover">
-              <h3 className="text-2xl font-display font-bold mb-6 text-white dark:text-white">
+              <h3 className="text-2xl font-display font-bold mb-6 text-black dark:text-white">
                 Get in Touch
               </h3>
               <div className="space-y-6">
@@ -205,10 +205,10 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
                         <Icon className="w-6 h-6 text-white" />
                       </div>
                       <div>
-                        <h4 className="font-semibold mb-1 text-white dark:text-white">
+                        <h4 className="font-semibold mb-1 text-black dark:text-white">
                           {info.title}
                         </h4>
-                        <p className="text-gray-300">{info.value}</p>
+                        <p className="text-black dark:text-gray-300">{info.value}</p>
                       </div>
                     </div>
                   );
@@ -217,10 +217,10 @@ export function ContactSection({ onAuthToggle }: ContactSectionProps) {
             </div>
 
             <div className="glassmorphism dark:glassmorphism-dark p-8 rounded-2xl cosmic-glow-hover">
-              <h3 className="text-xl font-display font-bold mb-4 text-white dark:text-white">
+              <h3 className="text-xl font-display font-bold mb-4 text-black dark:text-white">
                 Start Your Free Consultation
               </h3>
-              <p className="text-gray-300 mb-6">
+              <p className="text-black dark:text-gray-300 mb-6">
                 Book a free 30-minute consultation with our GMAT experts to create your personalized study plan.
               </p>
               <Button

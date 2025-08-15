@@ -71,7 +71,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
             variant="ghost"
             size="icon"
             onClick={onClose}
-            className="absolute top-4 right-4 text-gray-400 hover:text-white"
+            className="absolute top-4 right-4 text-gray-400 hover:text-black dark:hover:text-white"
             data-testid="button-close-auth"
           >
             <X className="h-6 w-6" />
@@ -80,7 +80,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
 
         {mode === "login" ? (
           <div className="space-y-6">
-            <h2 className="text-2xl font-display font-bold text-center text-white dark:text-white">
+            <h2 className="text-2xl font-display font-bold text-center text-black dark:text-white">
               Welcome Back, Space Explorer
             </h2>
             <Form {...loginForm}>
@@ -90,12 +90,12 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Email</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Email</FormLabel>
                       <FormControl>
                         <Input
                           type="email"
                           placeholder="Enter your email"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="input-login-email"
                           {...field}
                         />
@@ -110,12 +110,12 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                   name="password"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Password</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Password</FormLabel>
                       <FormControl>
                         <Input
                           type="password"
                           placeholder="Enter your password"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="input-login-password"
                           {...field}
                         />
@@ -137,7 +137,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
             </Form>
 
             <div className="text-center">
-              <p className="text-gray-300">New to the cosmic journey?</p>
+              <p className="text-black dark:text-gray-300">New to the cosmic journey?</p>
               <Button
                 variant="link"
                 onClick={() => switchMode("register")}
@@ -150,7 +150,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
           </div>
         ) : (
           <div className="space-y-6">
-            <h2 className="text-2xl font-display font-bold text-center text-white dark:text-white">
+            <h2 className="text-2xl font-display font-bold text-center text-black dark:text-white">
               Begin Your Cosmic Journey
             </h2>
             <Form {...registerForm}>
@@ -161,11 +161,11 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                     name="firstName"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-white dark:text-white">First Name</FormLabel>
+                        <FormLabel className="text-black dark:text-white">First Name</FormLabel>
                         <FormControl>
                           <Input
                             placeholder="First name"
-                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                             data-testid="input-register-first-name"
                             {...field}
                           />
@@ -180,11 +180,11 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                     name="lastName"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-white dark:text-white">Last Name</FormLabel>
+                        <FormLabel className="text-black dark:text-white">Last Name</FormLabel>
                         <FormControl>
                           <Input
                             placeholder="Last name"
-                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                            className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                             data-testid="input-register-last-name"
                             {...field}
                           />
@@ -200,12 +200,12 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Email</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Email</FormLabel>
                       <FormControl>
                         <Input
                           type="email"
                           placeholder="Enter your email"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="input-register-email"
                           {...field}
                         />
@@ -220,12 +220,12 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                   name="password"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Password</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Password</FormLabel>
                       <FormControl>
                         <Input
                           type="password"
                           placeholder="Create a password"
-                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-white placeholder:text-gray-400"
+                          className="glassmorphism dark:glassmorphism-dark border-0 focus:ring-2 focus:ring-cosmic-500 text-black dark:text-white placeholder:text-gray-400"
                           data-testid="input-register-password"
                           {...field}
                         />
@@ -240,7 +240,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
                   name="targetScore"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-white dark:text-white">Target Score</FormLabel>
+                      <FormLabel className="text-black dark:text-white">Target Score</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
                           <SelectTrigger 
@@ -274,7 +274,7 @@ export function AuthModal({ isOpen, onClose, initialMode }: AuthModalProps) {
             </Form>
 
             <div className="text-center">
-              <p className="text-gray-300">Already exploring the cosmos?</p>
+              <p className="text-black dark:text-gray-300">Already exploring the cosmos?</p>
               <Button
                 variant="link"
                 onClick={() => switchMode("login")}

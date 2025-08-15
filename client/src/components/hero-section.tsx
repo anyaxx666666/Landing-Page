@@ -65,14 +65,14 @@ export function HeroSection() {
     <section id="hero" className="relative section-min-height flex items-center justify-center pt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
         <div className="animate-float">
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold mb-6 cosmic-glow text-white dark:text-white">
+          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display font-bold mb-6 cosmic-glow text-black dark:text-white">
             Master the{" "}
             <span className="text-purple-700 dark:text-purple-400 font-bold">
               GMAT
             </span>{" "}
             Universe
           </h1>
-          <p className="text-xl sm:text-2xl mb-8 text-gray-300 max-w-3xl mx-auto">
+          <p className="text-xl sm:text-2xl mb-8 text-black dark:text-gray-300 max-w-3xl mx-auto">
             Embark on your journey to business school success with our cosmic approach to GMAT preparation
           </p>
         </div>
@@ -88,7 +88,7 @@ export function HeroSection() {
           <Button
             onClick={downloadBrochure}
             variant="outline"
-            className="cosmic-glow-hover px-8 py-4 glassmorphism dark:glassmorphism-dark border-white/20 text-white hover:text-white hover:bg-white/10 font-semibold text-lg h-auto"
+            className="cosmic-glow-hover px-8 py-4 glassmorphism dark:glassmorphism-dark border-white/20 text-black dark:text-white hover:text-black dark:hover:text-white hover:bg-white/10 font-semibold text-lg h-auto"
             data-testid="button-download-brochure"
           >
             Download Brochure

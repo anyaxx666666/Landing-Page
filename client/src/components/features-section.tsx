@@ -30,10 +30,10 @@ export function FeaturesSection() {
     <section id="features" className="relative section-min-height py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-5xl font-display font-bold mb-6 cosmic-glow text-white dark:text-white">
+          <h2 className="text-3xl sm:text-5xl font-display font-bold mb-6 cosmic-glow text-black dark:text-white">
             Cosmic Features
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          <p className="text-xl text-black dark:text-gray-300 max-w-3xl mx-auto">
             Discover the tools and resources that will propel your GMAT score to stellar heights
           </p>
         </div>
@@ -50,10 +50,10 @@ export function FeaturesSection() {
                 <div className="w-16 h-16 bg-gradient-to-br from-cosmic-500 to-cosmic-600 rounded-2xl flex items-center justify-center mb-6 mx-auto">
                   <Icon className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-xl font-display font-bold mb-4 text-center text-white dark:text-white">
+                <h3 className="text-xl font-display font-bold mb-4 text-center text-black dark:text-white">
                   {feature.title}
                 </h3>
-                <p className="text-gray-300 text-center">
+                <p className="text-black dark:text-gray-300 text-center">
                   {feature.description}
                 </p>
               </div>
@@ -69,10 +69,10 @@ export function FeaturesSection() {
               className="glassmorphism dark:glassmorphism-dark p-6 rounded-xl text-center cosmic-glow-hover"
             >
               <div className="text-2xl mb-2">{feature.emoji}</div>
-              <h4 className="font-semibold mb-2 text-white dark:text-white">
+              <h4 className="font-semibold mb-2 text-black dark:text-white">
                 {feature.title}
               </h4>
-              <p className="text-sm text-gray-300">{feature.description}</p>
+              <p className="text-sm text-black dark:text-gray-300">{feature.description}</p>
             </div>
           ))}
         </div>
